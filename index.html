@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Qaiser Ahmad, programmer, AI developer, and designer.">
+  <title>Qaiser Ahmad | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: Arial, Helvetica, sans-serif; background: #f4f7fb; color: #172033; line-height: 1.6; }
+    header { background: #101827; padding: 18px 8%; position: sticky; top: 0; z-index: 10; }
+    .navbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .logo { color: #38bdf8; font-size: 25px; letter-spacing: 1px; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 22px; list-style: none; }
+    nav a { color: #e2e8f0; text-decoration: none; font-size: 14px; transition: color .2s; }
+    nav a:hover { color: #38bdf8; }
+    .hero { min-height: 78vh; display: flex; align-items: center; padding: 80px 10%; color: white; background: linear-gradient(135deg, #101827, #1e3a5f); }
+    .hero-content { max-width: 760px; }
+    .eyebrow { color: #38bdf8; letter-spacing: 3px; font-size: 12px; font-weight: bold; margin-bottom: 18px; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.7rem); line-height: 1.15; margin-bottom: 18px; }
+    h1 span { color: #38bdf8; }
+    .hero h2 { color: #cbd5e1; font-size: clamp(1.1rem, 2.5vw, 1.5rem); margin-bottom: 18px; font-weight: 500; }
+    .hero p { color: #dbe4ef; max-width: 650px; margin-bottom: 28px; }
+    .btn { display: inline-block; background: #38bdf8; color: #101827; padding: 12px 23px; border-radius: 6px; text-decoration: none; font-weight: bold; transition: .2s; }
+    .btn:hover { background: white; transform: translateY(-2px); }
+    section:not(.hero) { padding: 72px 10%; text-align: center; }
+    .section-title { font-size: 2rem; color: #101827; margin-bottom: 28px; }
+    .about p { max-width: 760px; margin: auto; color: #586579; }
+    .cards { display: flex; justify-content: center; flex-wrap: wrap; gap: 22px; }
+    .card { width: min(100%, 290px); padding: 28px 22px; background: white; border-radius: 12px; box-shadow: 0 5px 22px rgba(15, 23, 42, .07); transition: transform .2s; }
+    .card:hover { transform: translateY(-6px); }
+    .card .symbol { font-size: 30px; margin-bottom: 12px; }
+    .card h3 { color: #168fc0; margin-bottom: 10px; }
+    .card p { color: #64748b; font-size: 14px; }
+    .projects { background: #edf3f8; }
+    .contact { background: #e8f3fa; }
+    .contact p { color: #586579; margin-bottom: 22px; }
+    footer { background: #101827; color: #cbd5e1; text-align: center; padding: 20px; font-size: 14px; }
+    @media (max-width: 650px) {
+      header { padding: 16px 5%; }
+      .navbar { flex-direction: column; }
+      nav ul { justify-content: center; gap: 12px 18px; }
+      .hero { min-height: 70vh; padding: 65px 7%; }
+      section:not(.hero) { padding: 58px 7%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h2 class="logo">SALMAN.</h2>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Qaiser Ahmad</span></h1>
+        <h2>Programmer&nbsp; | &nbsp;AI Developer&nbsp; | &nbsp;Designer</h2>
+        <p>I enjoy solving problems with code, exploring artificial intelligence, and creating clean, engaging designs. I am always learning and working on new ideas.</p>
+        <a class="btn" href="#contact">Contact Me</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">About Me</h2>
+      <p>Hello! My name is Qaiser Ahmad. I am interested in programming, artificial intelligence, and graphic design. I enjoy learning new technologies and using creativity to build useful digital experiences.</p>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">My Skills</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="symbol" aria-hidden="true">💻</div>
+          <h3>Programming</h3>
+          <p>Writing code, solving problems, and building websites and applications.</p>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">🤖</div>
+          <h3>AI Development</h3>
+          <p>Exploring artificial intelligence, machine learning, and AI-powered solutions.</p>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">🎨</div>
+          <h3>Design</h3>
+          <p>Creating attractive graphics, layouts, and clear visual experiences.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2 class="section-title">My Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Personal Portfolio</h3>
+          <p>A website to introduce myself and present my skills.</p>
+        </article>
+        <article class="card">
+          <h3>AI Projects</h3>
+          <p>Learning and experimenting with practical AI applications.</p>
+        </article>
+        <article class="card">
+          <h3>Creative Designs</h3>
+          <p>Design concepts and visual content for digital platforms.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Let's Connect</h2>
+      <p>Have a question, project, or opportunity? Feel free to get in touch.</p>
+      <!-- Replace the example email address with Qaiser's real email. -->
+      <a class="btn" href="mailto:your-email@example.com">Send an Email</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Qaiser Ahmad. All rights reserved.</p>
+  </footer>
+</body>
+</html>
